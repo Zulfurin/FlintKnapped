@@ -1,0 +1,17 @@
+package com.zulfurin.flintknapped;
+
+import com.mojang.logging.LogUtils;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.common.Mod;
+import org.slf4j.Logger;
+
+@Mod(FlintKnapped.MODID)
+public class FlintKnapped {
+
+    public static final String MODID = "flintknapped";
+    public static final Logger LOGGER = LogUtils.getLogger();
+
+    public FlintKnapped(IEventBus modEventBus) {
+        LOGGER.info("Initializing FlintKnapped");
+    }
+}
