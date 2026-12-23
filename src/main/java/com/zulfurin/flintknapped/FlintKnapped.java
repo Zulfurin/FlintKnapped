@@ -1,5 +1,8 @@
 package com.zulfurin.flintknapped;
 
+import com.zulfurin.flintknapped.registry.ModItems;
+import com.zulfurin.flintknapped.registry.ModCreativeTabs;
+
 import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
@@ -13,5 +16,8 @@ public class FlintKnapped {
 
     public FlintKnapped(IEventBus modEventBus) {
         LOGGER.info("Initializing FlintKnapped");
+
+        ModItems.register(modEventBus);
+        ModCreativeTabs.register(modEventBus);
     }
 }
