@@ -2,6 +2,7 @@ package com.zulfurin.flintknapped.registry;
 
 import com.zulfurin.flintknapped.FlintKnapped;
 import com.zulfurin.flintknapped.item.FlintKnifeItem;
+import com.zulfurin.flintknapped.item.MakeshiftBrushItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -20,6 +21,12 @@ public class ModItems {
                             new Item.Properties()
                                     .durability(32)
                                     .attributes(FlintKnifeItem.createAttributes())
+                    ));
+
+    public static final DeferredItem<MakeshiftBrushItem> MAKESHIFT_BRUSH =
+            ITEMS.register("makeshift_brush",
+                    () -> new MakeshiftBrushItem(
+                            new Item.Properties().durability(16)
                     ));
 
     public static void register(IEventBus modEventBus) {
