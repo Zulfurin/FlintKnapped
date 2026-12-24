@@ -1,0 +1,19 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "F",
+        "S"
+    ],
+    "key": {
+        "F": {
+            "item": "flintknapped:flint_shard"
+        },
+        "S": {
+            "item": "minecraft:stick"
+        }
+    },
+    "result": {
+        "id": "flintknapped:flint_knife",
+        "count": 1
+    }
+}

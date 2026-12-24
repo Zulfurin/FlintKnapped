@@ -19,8 +19,12 @@ public class ModCreativeTabs {
                             .icon(() -> ModItems.FLINT_SHARD.get().getDefaultInstance())
                             .displayItems((parameters, output) -> {
                                 output.accept(ModItems.FLINT_SHARD.get());
+                                output.accept(ModItems.PLANT_FIBER.get());
+                                output.accept(ModItems.FLINT_KNIFE.get());
                             }).build()
             );
 
-    public static void register(IEventBus modEventBus) { CREATIVE_MODE_TABS.register(modEventBus); }
+    public static void register(IEventBus modEventBus) {
+        CREATIVE_MODE_TABS.register(modEventBus);
+    }
 }

@@ -1,7 +1,7 @@
 package com.zulfurin.flintknapped.registry;
 
 import com.zulfurin.flintknapped.FlintKnapped;
-
+import com.zulfurin.flintknapped.item.FlintKnifeItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -12,7 +12,18 @@ public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(FlintKnapped.MODID);
 
     public static final DeferredItem<Item> FLINT_SHARD = ITEMS.registerSimpleItem("flint_shard", new Item.Properties());
+    public static final DeferredItem<Item> PLANT_FIBER = ITEMS.registerSimpleItem("plant_fiber", new Item.Properties());
 
-    public static void register(IEventBus modEventBus) { ITEMS.register(modEventBus); }
+    public static final DeferredItem<FlintKnifeItem> FLINT_KNIFE =
+            ITEMS.register("flint_knife",
+                    () -> new FlintKnifeItem(
+                            new Item.Properties()
+                                    .durability(32)
+                                    .attributes(FlintKnifeItem.createAttributes())
+                    ));
+
+    public static void register(IEventBus modEventBus) {
+        ITEMS.register(modEventBus);
+    }
 
 }

@@ -10,5 +10,6 @@ import net.minecraft.world.level.block.Block;
 public class ModTags {
 
     public static final TagKey<Block> KNAPPING_SURFACES = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(FlintKnapped.MODID, "knapping_surfaces"));
+    public static final TagKey<Block> FIBER_HARVESTABLE = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(FlintKnapped.MODID, "fiber_harvestable"));
 
 }
