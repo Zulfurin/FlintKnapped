@@ -2,10 +2,13 @@ package com.zulfurin.flintknapped;
 
 import com.zulfurin.flintknapped.registry.ModItems;
 import com.zulfurin.flintknapped.registry.ModCreativeTabs;
+import com.zulfurin.flintknapped.gameplay.KnappingHandler;
+import com.zulfurin.flintknapped.registry.ModSounds;
 
 import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.common.NeoForge;
 import org.slf4j.Logger;
 
 @Mod(FlintKnapped.MODID)
@@ -19,5 +22,7 @@ public class FlintKnapped {
 
         ModItems.register(modEventBus);
         ModCreativeTabs.register(modEventBus);
+        NeoForge.EVENT_BUS.register(KnappingHandler.class);
+        ModSounds.SOUND_EVENTS.register(modEventBus);
     }
 }

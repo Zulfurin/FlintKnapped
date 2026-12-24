@@ -1,0 +1,12 @@
+{
+    "knapping.strike": {
+        "sounds": [
+            "flintknapped:knapping/strike"
+        ]
+    },
+    "knapping.snap": {
+        "sounds": [
+            "flintknapped:knapping/snap"
+        ]
+    }
+}
