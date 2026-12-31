@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "FP",
+        "S "
+    ],
+    "key": {
+        "F": {
+            "item": "flintknapped:flint_shard"
+        },
+        "P": {
+            "item": "flintknapped:plant_fiber"
+        },
+        "S": {
+            "item": "minecraft:stick"
+        }
+    },
+    "result": {
+        "id": "flintknapped:flint_hatchet",
+        "count": 1
+    }
+}

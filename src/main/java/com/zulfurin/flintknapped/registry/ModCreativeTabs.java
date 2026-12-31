@@ -19,8 +19,9 @@ public class ModCreativeTabs {
                             .icon(() -> ModItems.FLINT_SHARD.get().getDefaultInstance())
                             .displayItems((parameters, output) -> {
                                 output.accept(ModItems.FLINT_SHARD.get());
-                                output.accept(ModItems.PLANT_FIBER.get());
                                 output.accept(ModItems.FLINT_KNIFE.get());
+                                output.accept(ModItems.FLINT_HATCHET.get());
+                                output.accept(ModItems.PLANT_FIBER.get());
                                 output.accept(ModItems.MAKESHIFT_BRUSH.get());
                             }).build()
             );

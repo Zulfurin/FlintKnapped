@@ -1,17 +1,19 @@
 {
-    "type": "minecraft:crafting_shaped",
-    "pattern": [
-        "FS",
-        "SS"
-    ],
-    "key": {
-        "F": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
             "item": "flintknapped:plant_fiber"
         },
-        "S": {
+        {
+            "item": "minecraft:stick"
+        },
+        {
+            "item": "minecraft:stick"
+        },
+        {
             "item": "minecraft:stick"
         }
-    },
+    ],
     "result": {
         "id": "flintknapped:makeshift_brush",
         "count": 1

@@ -1,11 +1,14 @@
 {
     "type": "minecraft:crafting_shaped",
     "pattern": [
-        "SS",
-        "FS"
+        "PF",
+        "S "
     ],
     "key": {
         "F": {
+            "item": "flintknapped:flint_shard"
+        },
+        "P": {
             "item": "flintknapped:plant_fiber"
         },
         "S": {
@@ -13,7 +16,7 @@
         }
     },
     "result": {
-        "id": "flintknapped:makeshift_brush",
+        "id": "flintknapped:flint_hatchet",
         "count": 1
     }
 }

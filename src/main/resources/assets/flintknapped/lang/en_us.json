@@ -2,6 +2,7 @@
     "itemGroup.flintknapped": "FlintKnapped",
     "item.flintknapped.flint_shard": "Flint Shard",
     "item.flintknapped.flint_knife": "Flint Knife",
+    "item.flintknapped.flint_hatchet": "Flint Hatchet",
     "item.flintknapped.plant_fiber": "Plant Fiber",
     "item.flintknapped.makeshift_brush": "Makeshift Brush"
 }

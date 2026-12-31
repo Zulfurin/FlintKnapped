@@ -4,6 +4,7 @@ import com.mojang.logging.LogUtils;
 import com.zulfurin.flintknapped.gameplay.BrushingHandler;
 import com.zulfurin.flintknapped.gameplay.CaveVineHarvestHandler;
 import com.zulfurin.flintknapped.gameplay.KnappingHandler;
+import com.zulfurin.flintknapped.gameplay.WoodHarvestHandler;
 import com.zulfurin.flintknapped.registry.ModCreativeTabs;
 import com.zulfurin.flintknapped.registry.ModItems;
 import com.zulfurin.flintknapped.registry.ModLootModifiers;
@@ -27,6 +28,7 @@ public class FlintKnapped {
         NeoForge.EVENT_BUS.register(KnappingHandler.class);
         NeoForge.EVENT_BUS.register(BrushingHandler.class);
         NeoForge.EVENT_BUS.register(CaveVineHarvestHandler.class);
+        NeoForge.EVENT_BUS.register(WoodHarvestHandler.class);
         ModSounds.SOUND_EVENTS.register(modEventBus);
         ModLootModifiers.register(modEventBus);
     }

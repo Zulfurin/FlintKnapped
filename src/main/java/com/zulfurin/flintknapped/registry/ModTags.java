@@ -11,5 +11,6 @@ public class ModTags {
 
     public static final TagKey<Block> KNAPPING_SURFACES = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(FlintKnapped.MODID, "knapping_surfaces"));
     public static final TagKey<Block> FIBER_HARVESTABLE = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(FlintKnapped.MODID, "fiber_harvestable"));
+    public static final TagKey<Block> AXE_REQUIRED = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(FlintKnapped.MODID, "axe_required"));
 
 }
