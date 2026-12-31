@@ -21,6 +21,7 @@ public class ModCreativeTabs {
                                 output.accept(ModItems.FLINT_SHARD.get());
                                 output.accept(ModItems.PLANT_FIBER.get());
                                 output.accept(ModItems.FLINT_KNIFE.get());
+                                output.accept(ModItems.MAKESHIFT_BRUSH.get());
                             }).build()
             );
 
