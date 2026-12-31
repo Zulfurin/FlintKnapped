@@ -2,6 +2,15 @@
     "replace": false,
     "values": [
         "minecraft:short_grass",
-        "minecraft:tall_grass"
+        "minecraft:tall_grass",
+        "minecraft:fern",
+        "minecraft:large_fern",
+        "minecraft:sweet_berry_bush",
+        "minecraft:vine",
+        "minecraft:cave_vines",
+        "minecraft:cave_vines_plant",
+        "minecraft:hanging_roots",
+        "minecraft:seagrass",
+        "minecraft:tall_seagrass"
     ]
 }
